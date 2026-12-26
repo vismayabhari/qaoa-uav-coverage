@@ -1,0 +1,75 @@
+{
+ "backend": "ibm_fez",
+ "job_id": "dbfom1vgdj9s73bc4pag",
+ "date": "2026-10-26",
+ "shots": 4000,
+ "reps": 3,
+ "two_qubit_gates": [
+  81,
+  180,
+  308
+ ],
+ "circuits": [
+  {
+   "label": "[1]/[21] coverage p=1",
+   "valid_shots": [
+    56,
+    69,
+    69
+   ],
+   "p_valid": [
+    0.014,
+    0.01725,
+    0.01725
+   ],
+   "mean": 0.01617,
+   "sd": 0.00188,
+   "pooled": 0.01617,
+   "pooled_wilson95": [
+    0.01406,
+    0.01858
+   ]
+  },
+  {
+   "label": "[1]/[21] coverage p=2",
+   "valid_shots": [
+    107,
+    89,
+    102
+   ],
+   "p_valid": [
+    0.02675,
+    0.02225,
+    0.0255
+   ],
+   "mean": 0.02483,
+   "sd": 0.00232,
+   "pooled": 0.02483,
+   "pooled_wilson95": [
+    0.0222,
+    0.02777
+   ]
+  },
+  {
+   "label": "[1]/[21] coverage p=3",
+   "valid_shots": [
+    208,
+    192,
+    200
+   ],
+   "p_valid": [
+    0.052,
+    0.048,
+    0.05
+   ],
+   "mean": 0.05,
+   "sd": 0.002,
+   "pooled": 0.05,
+   "pooled_wilson95": [
+    0.04624,
+    0.05405
+   ]
+  }
+ ],
+ "usage_seconds": 12.0
+}

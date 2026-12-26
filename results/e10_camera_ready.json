@@ -1,0 +1,150 @@
+{
+ "A_free": {
+  "sbf": [
+   {
+    "p": 1,
+    "P_opt": 0.05240068642821537,
+    "P_full": 0.10480137285643065,
+    "P_simple_avoiding_obstacle": 1.0000000000000007,
+    "n_full_in_space": 2,
+    "subspace": 12,
+    "P_opt_E1": 0.052400697021420806
+   },
+   {
+    "p": 2,
+    "P_opt": 0.11393731534649804,
+    "P_full": 0.16135691981750688,
+    "P_simple_avoiding_obstacle": 0.9999999999999996,
+    "n_full_in_space": 2,
+    "subspace": 12,
+    "P_opt_E1": 0.11166126255834236
+   },
+   {
+    "p": 3,
+    "P_opt": 0.19298202491990357,
+    "P_full": 0.4152789697889708,
+    "P_simple_avoiding_obstacle": 0.9999999999999989,
+    "n_full_in_space": 2,
+    "subspace": 12,
+    "P_opt_E1": 0.19314989978368058
+   }
+  ],
+  "penalty_P_valid_full": [
+   0.012140268624324962,
+   0.018207000285263737,
+   0.012657800208664628
+  ]
+ },
+ "B_obstacle": {
+  "sbf": [
+   {
+    "p": 1,
+    "P_opt": 0.6688558487604893,
+    "P_full": 0.6688558487604893,
+    "P_simple_avoiding_obstacle": 0.6710719950662916,
+    "n_full_in_space": 1,
+    "subspace": 8,
+    "P_opt_E1": 0.6688558487604627
+   },
+   {
+    "p": 2,
+    "P_opt": 0.668248369900776,
+    "P_full": 0.668248369900776,
+    "P_simple_avoiding_obstacle": 0.6703364865970541,
+    "n_full_in_space": 1,
+    "subspace": 8,
+    "P_opt_E1": 0.6682211002543532
+   },
+   {
+    "p": 3,
+    "P_opt": 0.8342274952226911,
+    "P_full": 0.8342274952226911,
+    "P_simple_avoiding_obstacle": 0.836240529491684,
+    "n_full_in_space": 1,
+    "subspace": 8,
+    "P_opt_E1": 0.8344721842291385
+   }
+  ],
+  "penalty_P_valid_full": [
+   0.057909041617842445,
+   0.13655189271702928,
+   0.14066064439479517
+  ]
+ },
+ "sbf_gates_A": {
+  "valid_paths": 12,
+  "sbf_pairs": 18,
+  "qubits": 12,
+  "ancillas": 0,
+  "two_qubit_gates_one_mixer_layer": 6360,
+  "depth": 16086
+ },
+ "hardware_coverage_B": [
+  {
+   "p": 1,
+   "first_run": 107,
+   "first_run_wilson95": [
+    0.02219,
+    0.03222
+   ],
+   "repeats": [
+    56,
+    69,
+    69
+   ],
+   "repeats_pooled_wilson95": [
+    0.01406,
+    0.01858
+   ],
+   "all_four_pooled": 0.0188125,
+   "all_four_wilson95": [
+    0.01682,
+    0.02104
+   ]
+  },
+  {
+   "p": 2,
+   "first_run": 10,
+   "first_run_wilson95": [
+    0.00136,
+    0.0046
+   ],
+   "repeats": [
+    107,
+    89,
+    102
+   ],
+   "repeats_pooled_wilson95": [
+    0.0222,
+    0.02777
+   ],
+   "all_four_pooled": 0.01925,
+   "all_four_wilson95": [
+    0.01723,
+    0.0215
+   ]
+  },
+  {
+   "p": 3,
+   "first_run": 50,
+   "first_run_wilson95": [
+    0.00949,
+    0.01644
+   ],
+   "repeats": [
+    208,
+    192,
+    200
+   ],
+   "repeats_pooled_wilson95": [
+    0.04624,
+    0.05405
+   ],
+   "all_four_pooled": 0.040625,
+   "all_four_wilson95": [
+    0.03767,
+    0.0438
+   ]
+  }
+ ]
+}

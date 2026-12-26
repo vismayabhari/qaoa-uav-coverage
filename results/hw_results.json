@@ -1,0 +1,337 @@
+{
+ "backend": "ibm_fez",
+ "date": "2026-10-13",
+ "shots": 4000,
+ "usage_seconds": 26.0,
+ "circuits": [
+  {
+   "label": "[16] chain-5 p=1",
+   "qubits": 5,
+   "two_qubit_gates": 8,
+   "depth": 39,
+   "ideal": {
+    "approx_ratio": 0.7805,
+    "p_optimal": 0.3332
+   },
+   "hardware": {
+    "approx_ratio": 0.7444,
+    "p_optimal": 0.2838
+   }
+  },
+  {
+   "label": "[16] chain-5 p=2",
+   "qubits": 5,
+   "two_qubit_gates": 16,
+   "depth": 53,
+   "ideal": {
+    "approx_ratio": 0.8818,
+    "p_optimal": 0.5588
+   },
+   "hardware": {
+    "approx_ratio": 0.8202,
+    "p_optimal": 0.416
+   }
+  },
+  {
+   "label": "[16] chain-5 p=3",
+   "qubits": 5,
+   "two_qubit_gates": 24,
+   "depth": 70,
+   "ideal": {
+    "approx_ratio": 0.9432,
+    "p_optimal": 0.8113
+   },
+   "hardware": {
+    "approx_ratio": 0.85,
+    "p_optimal": 0.5565
+   }
+  },
+  {
+   "label": "[16] chain-5 p=4",
+   "qubits": 5,
+   "two_qubit_gates": 32,
+   "depth": 86,
+   "ideal": {
+    "approx_ratio": 0.9892,
+    "p_optimal": 0.9587
+   },
+   "hardware": {
+    "approx_ratio": 0.8679,
+    "p_optimal": 0.6652
+   }
+  },
+  {
+   "label": "[16] chain-7 p=1",
+   "qubits": 7,
+   "two_qubit_gates": 12,
+   "depth": 55,
+   "ideal": {
+    "approx_ratio": 0.7692,
+    "p_optimal": 0.1723
+   },
+   "hardware": {
+    "approx_ratio": 0.7377,
+    "p_optimal": 0.1388
+   }
+  },
+  {
+   "label": "[16] chain-7 p=2",
+   "qubits": 7,
+   "two_qubit_gates": 24,
+   "depth": 69,
+   "ideal": {
+    "approx_ratio": 0.8608,
+    "p_optimal": 0.3539
+   },
+   "hardware": {
+    "approx_ratio": 0.8152,
+    "p_optimal": 0.2887
+   }
+  },
+  {
+   "label": "[16] chain-7 p=3",
+   "qubits": 7,
+   "two_qubit_gates": 36,
+   "depth": 89,
+   "ideal": {
+    "approx_ratio": 0.9094,
+    "p_optimal": 0.509
+   },
+   "hardware": {
+    "approx_ratio": 0.8482,
+    "p_optimal": 0.3865
+   }
+  },
+  {
+   "label": "[16] chain-7 p=4",
+   "qubits": 7,
+   "two_qubit_gates": 48,
+   "depth": 101,
+   "ideal": {
+    "approx_ratio": 0.9264,
+    "p_optimal": 0.5991
+   },
+   "hardware": {
+    "approx_ratio": 0.8323,
+    "p_optimal": 0.3722
+   }
+  },
+  {
+   "label": "[16] moebius-6 p=1",
+   "qubits": 6,
+   "two_qubit_gates": 28,
+   "depth": 73,
+   "ideal": {
+    "approx_ratio": 0.6925,
+    "p_optimal": 0.3342
+   },
+   "hardware": {
+    "approx_ratio": 0.6632,
+    "p_optimal": 0.2545
+   }
+  },
+  {
+   "label": "[16] moebius-6 p=2",
+   "qubits": 6,
+   "two_qubit_gates": 70,
+   "depth": 182,
+   "ideal": {
+    "approx_ratio": 0.8911,
+    "p_optimal": 0.7614
+   },
+   "hardware": {
+    "approx_ratio": 0.7393,
+    "p_optimal": 0.4145
+   }
+  },
+  {
+   "label": "[16] moebius-6 p=3",
+   "qubits": 6,
+   "two_qubit_gates": 105,
+   "depth": 233,
+   "ideal": {
+    "approx_ratio": 0.9691,
+    "p_optimal": 0.9269
+   },
+   "hardware": {
+    "approx_ratio": 0.589,
+    "p_optimal": 0.136
+   }
+  },
+  {
+   "label": "[16] moebius-6 p=4",
+   "qubits": 6,
+   "two_qubit_gates": 139,
+   "depth": 299,
+   "ideal": {
+    "approx_ratio": 0.9964,
+    "p_optimal": 0.9924
+   },
+   "hardware": {
+    "approx_ratio": 0.7021,
+    "p_optimal": 0.39
+   }
+  },
+  {
+   "label": "[18] problem 1",
+   "qubits": 6,
+   "two_qubit_gates": 79,
+   "depth": 193,
+   "ideal": {
+    "p_ground": 0.3927,
+    "shares": [
+     0.332,
+     0.239,
+     0.258,
+     0.171
+    ],
+    "max_over_min": 1.95,
+    "tvd_from_uniform": 0.09
+   },
+   "hardware": {
+    "p_ground": 0.2667,
+    "shares": [
+     0.083,
+     0.03,
+     0.614,
+     0.273
+    ],
+    "max_over_min": 20.47,
+    "tvd_from_uniform": 0.387
+   }
+  },
+  {
+   "label": "[18] problem 2",
+   "qubits": 6,
+   "two_qubit_gates": 34,
+   "depth": 96,
+   "ideal": {
+    "p_ground": 0.5613,
+    "shares": [
+     0.686,
+     0.109,
+     0.205
+    ],
+    "max_over_min": 6.31,
+    "tvd_from_uniform": 0.353
+   },
+   "hardware": {
+    "p_ground": 0.4158,
+    "shares": [
+     0.79,
+     0.08,
+     0.13
+    ],
+    "max_over_min": 9.87,
+    "tvd_from_uniform": 0.456
+   }
+  },
+  {
+   "label": "[18] problem 3",
+   "qubits": 6,
+   "two_qubit_gates": 33,
+   "depth": 87,
+   "ideal": {
+    "p_ground": 0.5262,
+    "shares": [
+     0.217,
+     0.243,
+     0.163,
+     0.149,
+     0.228
+    ],
+    "max_over_min": 1.62,
+    "tvd_from_uniform": 0.087
+   },
+   "hardware": {
+    "p_ground": 0.3845,
+    "shares": [
+     0.161,
+     0.323,
+     0.161,
+     0.151,
+     0.205
+    ],
+    "max_over_min": 2.14,
+    "tvd_from_uniform": 0.128
+   }
+  },
+  {
+   "label": "[1]/[21] coverage p=1",
+   "qubits": 12,
+   "two_qubit_gates": 81,
+   "depth": 147,
+   "ideal": {
+    "p_valid": 0.0583,
+    "p_optimal": 0.0583
+   },
+   "hardware": {
+    "p_valid": 0.0267,
+    "p_optimal": 0.0267
+   }
+  },
+  {
+   "label": "[1]/[21] coverage p=2",
+   "qubits": 12,
+   "two_qubit_gates": 180,
+   "depth": 293,
+   "ideal": {
+    "p_valid": 0.1406,
+    "p_optimal": 0.1406
+   },
+   "hardware": {
+    "p_valid": 0.0025,
+    "p_optimal": 0.0025
+   }
+  },
+  {
+   "label": "[1]/[21] coverage p=3",
+   "qubits": 12,
+   "two_qubit_gates": 308,
+   "depth": 407,
+   "ideal": {
+    "p_valid": 0.1429,
+    "p_optimal": 0.1429
+   },
+   "hardware": {
+    "p_valid": 0.0125,
+    "p_optimal": 0.0125
+   }
+  }
+ ],
+ "dd_[17]": [
+  {
+   "label": "[16] moebius-6 p=1",
+   "dd_off": {
+    "approx_ratio": 0.6632,
+    "p_optimal": 0.2545
+   },
+   "dd_on": {
+    "approx_ratio": 0.6589,
+    "p_optimal": 0.246
+   }
+  },
+  {
+   "label": "[16] moebius-6 p=2",
+   "dd_off": {
+    "approx_ratio": 0.7393,
+    "p_optimal": 0.4145
+   },
+   "dd_on": {
+    "approx_ratio": 0.7458,
+    "p_optimal": 0.4257
+   }
+  },
+  {
+   "label": "[16] moebius-6 p=3",
+   "dd_off": {
+    "approx_ratio": 0.589,
+    "p_optimal": 0.136
+   },
+   "dd_on": {
+    "approx_ratio": 0.5992,
+    "p_optimal": 0.1723
+   }
+  }
+ ]
+}

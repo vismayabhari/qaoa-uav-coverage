@@ -1,0 +1,1170 @@
+{
+ "configs": [
+  {
+   "config": "3\u00d73 open, far",
+   "instances": 5,
+   "qubits": 12,
+   "cycles": 13,
+   "full_paths": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "simple_paths": [
+    12,
+    12,
+    12,
+    12,
+    12
+   ],
+   "ground_state": {
+    "Penalty QUBO": [
+     "optimal path",
+     "optimal path",
+     "path + loop",
+     "optimal path",
+     "path + loop"
+    ],
+    "Cycle-4 HUBO": [
+     "optimal path",
+     "optimal path",
+     "optimal path",
+     "optimal path",
+     "optimal path"
+    ],
+    "Cycle HUBO": [
+     "optimal path",
+     "optimal path",
+     "optimal path",
+     "optimal path",
+     "optimal path"
+    ]
+   },
+   "uniform_P_full": 0.00048828125,
+   "sim_time_s": {
+    "SBF (ideal)": 5.814,
+    "Penalty QUBO": 26.834000000000003,
+    "Cycle-4 HUBO": 26.984,
+    "Cycle HUBO": 27.188
+   },
+   "by_depth": {
+    "1": {
+     "SBF (ideal)": {
+      "P_simple": [
+       1.0,
+       0.0
+      ],
+      "P_full": [
+       0.0947,
+       0.0009
+      ],
+      "P_opt": [
+       0.0473,
+       0.0005
+      ],
+      "P_loop": [
+       0.0,
+       0.0
+      ],
+      "starts_sd_P_opt": 0.0
+     },
+     "Penalty QUBO": {
+      "P_simple": [
+       0.0124,
+       0.0007
+      ],
+      "P_full": [
+       0.0124,
+       0.0006
+      ],
+      "P_opt": [
+       0.0064,
+       0.0004
+      ],
+      "P_loop": [
+       0.0124,
+       0.0006
+      ],
+      "starts_sd_P_opt": 0.0028
+     },
+     "Cycle-4 HUBO": {
+      "P_simple": [
+       0.0116,
+       0.0005
+      ],
+      "P_full": [
+       0.0115,
+       0.0005
+      ],
+      "P_opt": [
+       0.0059,
+       0.0003
+      ],
+      "P_loop": [
+       0.009,
+       0.0004
+      ],
+      "starts_sd_P_opt": 0.0026
+     },
+     "Cycle HUBO": {
+      "P_simple": [
+       0.0087,
+       0.0002
+      ],
+      "P_full": [
+       0.0086,
+       0.0002
+      ],
+      "P_opt": [
+       0.0044,
+       0.0001
+      ],
+      "P_loop": [
+       0.0074,
+       0.0002
+      ],
+      "starts_sd_P_opt": 0.0019
+     }
+    },
+    "2": {
+     "SBF (ideal)": {
+      "P_simple": [
+       1.0,
+       0.0
+      ],
+      "P_full": [
+       0.3061,
+       0.0288
+      ],
+      "P_opt": [
+       0.1547,
+       0.0128
+      ],
+      "P_loop": [
+       0.0,
+       0.0
+      ],
+      "starts_sd_P_opt": 0.0454
+     },
+     "Penalty QUBO": {
+      "P_simple": [
+       0.0156,
+       0.0033
+      ],
+      "P_full": [
+       0.0155,
+       0.0032
+      ],
+      "P_opt": [
+       0.0081,
+       0.0018
+      ],
+      "P_loop": [
+       0.0155,
+       0.0032
+      ],
+      "starts_sd_P_opt": 0.0018
+     },
+     "Cycle-4 HUBO": {
+      "P_simple": [
+       0.0147,
+       0.0053
+      ],
+      "P_full": [
+       0.0146,
+       0.0052
+      ],
+      "P_opt": [
+       0.0076,
+       0.0029
+      ],
+      "P_loop": [
+       0.0117,
+       0.0044
+      ],
+      "starts_sd_P_opt": 0.0022
+     },
+     "Cycle HUBO": {
+      "P_simple": [
+       0.0107,
+       0.0009
+      ],
+      "P_full": [
+       0.0107,
+       0.0009
+      ],
+      "P_opt": [
+       0.0055,
+       0.0005
+      ],
+      "P_loop": [
+       0.0091,
+       0.0011
+      ],
+      "starts_sd_P_opt": 0.0014
+     }
+    },
+    "3": {
+     "SBF (ideal)": {
+      "P_simple": [
+       1.0,
+       0.0
+      ],
+      "P_full": [
+       0.336,
+       0.0192
+      ],
+      "P_opt": [
+       0.1681,
+       0.0098
+      ],
+      "P_loop": [
+       0.0,
+       0.0
+      ],
+      "starts_sd_P_opt": 0.0242
+     },
+     "Penalty QUBO": {
+      "P_simple": [
+       0.0134,
+       0.0026
+      ],
+      "P_full": [
+       0.0134,
+       0.0026
+      ],
+      "P_opt": [
+       0.0069,
+       0.0013
+      ],
+      "P_loop": [
+       0.0134,
+       0.0026
+      ],
+      "starts_sd_P_opt": 0.0012
+     },
+     "Cycle-4 HUBO": {
+      "P_simple": [
+       0.0116,
+       0.0022
+      ],
+      "P_full": [
+       0.0116,
+       0.0023
+      ],
+      "P_opt": [
+       0.006,
+       0.0012
+      ],
+      "P_loop": [
+       0.0093,
+       0.0014
+      ],
+      "starts_sd_P_opt": 0.0017
+     },
+     "Cycle HUBO": {
+      "P_simple": [
+       0.0086,
+       0.0013
+      ],
+      "P_full": [
+       0.0084,
+       0.0014
+      ],
+      "P_opt": [
+       0.0044,
+       0.0008
+      ],
+      "P_loop": [
+       0.0075,
+       0.001
+      ],
+      "starts_sd_P_opt": 0.0014
+     }
+    }
+   }
+  },
+  {
+   "config": "3\u00d73 obstacle, adj.",
+   "instances": 5,
+   "qubits": 12,
+   "cycles": 13,
+   "full_paths": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "simple_paths": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "ground_state": {
+    "Penalty QUBO": [
+     "optimal path",
+     "optimal path",
+     "optimal path",
+     "optimal path",
+     "optimal path"
+    ],
+    "Cycle-4 HUBO": [
+     "optimal path",
+     "optimal path",
+     "optimal path",
+     "optimal path",
+     "optimal path"
+    ],
+    "Cycle HUBO": [
+     "optimal path",
+     "optimal path",
+     "optimal path",
+     "optimal path",
+     "optimal path"
+    ]
+   },
+   "uniform_P_full": 0.000244140625,
+   "sim_time_s": {
+    "SBF (ideal)": 6.209999999999999,
+    "Penalty QUBO": 27.176,
+    "Cycle-4 HUBO": 27.47,
+    "Cycle HUBO": 27.125999999999998
+   },
+   "by_depth": {
+    "1": {
+     "SBF (ideal)": {
+      "P_simple": [
+       0.6687,
+       0.0003
+      ],
+      "P_full": [
+       0.6667,
+       0.0003
+      ],
+      "P_opt": [
+       0.6667,
+       0.0003
+      ],
+      "P_loop": [
+       0.0,
+       0.0
+      ],
+      "starts_sd_P_opt": 0.3087
+     },
+     "Penalty QUBO": {
+      "P_simple": [
+       0.0524,
+       0.0022
+      ],
+      "P_full": [
+       0.0524,
+       0.0022
+      ],
+      "P_opt": [
+       0.0524,
+       0.0022
+      ],
+      "P_loop": [
+       0.0,
+       0.0
+      ],
+      "starts_sd_P_opt": 0.0016
+     },
+     "Cycle-4 HUBO": {
+      "P_simple": [
+       0.0402,
+       0.0024
+      ],
+      "P_full": [
+       0.0402,
+       0.0024
+      ],
+      "P_opt": [
+       0.0402,
+       0.0024
+      ],
+      "P_loop": [
+       0.0,
+       0.0
+      ],
+      "starts_sd_P_opt": 0.0009
+     },
+     "Cycle HUBO": {
+      "P_simple": [
+       0.0331,
+       0.0013
+      ],
+      "P_full": [
+       0.0331,
+       0.0013
+      ],
+      "P_opt": [
+       0.0331,
+       0.0013
+      ],
+      "P_loop": [
+       0.0,
+       0.0
+      ],
+      "starts_sd_P_opt": 0.0011
+     }
+    },
+    "2": {
+     "SBF (ideal)": {
+      "P_simple": [
+       0.6919,
+       0.0041
+      ],
+      "P_full": [
+       0.6824,
+       0.0034
+      ],
+      "P_opt": [
+       0.6824,
+       0.0034
+      ],
+      "P_loop": [
+       0.0,
+       0.0
+      ],
+      "starts_sd_P_opt": 0.0564
+     },
+     "Penalty QUBO": {
+      "P_simple": [
+       0.1338,
+       0.0034
+      ],
+      "P_full": [
+       0.1338,
+       0.0034
+      ],
+      "P_opt": [
+       0.1338,
+       0.0034
+      ],
+      "P_loop": [
+       0.0,
+       0.0
+      ],
+      "starts_sd_P_opt": 0.0308
+     },
+     "Cycle-4 HUBO": {
+      "P_simple": [
+       0.1037,
+       0.0097
+      ],
+      "P_full": [
+       0.1037,
+       0.0097
+      ],
+      "P_opt": [
+       0.1037,
+       0.0097
+      ],
+      "P_loop": [
+       0.0,
+       0.0
+      ],
+      "starts_sd_P_opt": 0.0205
+     },
+     "Cycle HUBO": {
+      "P_simple": [
+       0.077,
+       0.0169
+      ],
+      "P_full": [
+       0.077,
+       0.0169
+      ],
+      "P_opt": [
+       0.077,
+       0.0169
+      ],
+      "P_loop": [
+       0.0,
+       0.0
+      ],
+      "starts_sd_P_opt": 0.0157
+     }
+    },
+    "3": {
+     "SBF (ideal)": {
+      "P_simple": [
+       0.8382,
+       0.0447
+      ],
+      "P_full": [
+       0.8218,
+       0.0372
+      ],
+      "P_opt": [
+       0.8218,
+       0.0372
+      ],
+      "P_loop": [
+       0.0,
+       0.0
+      ],
+      "starts_sd_P_opt": 0.0576
+     },
+     "Penalty QUBO": {
+      "P_simple": [
+       0.1238,
+       0.0129
+      ],
+      "P_full": [
+       0.1238,
+       0.0129
+      ],
+      "P_opt": [
+       0.1238,
+       0.0129
+      ],
+      "P_loop": [
+       0.0,
+       0.0
+      ],
+      "starts_sd_P_opt": 0.0242
+     },
+     "Cycle-4 HUBO": {
+      "P_simple": [
+       0.0988,
+       0.0105
+      ],
+      "P_full": [
+       0.0988,
+       0.0105
+      ],
+      "P_opt": [
+       0.0988,
+       0.0105
+      ],
+      "P_loop": [
+       0.0,
+       0.0
+      ],
+      "starts_sd_P_opt": 0.0158
+     },
+     "Cycle HUBO": {
+      "P_simple": [
+       0.0812,
+       0.0104
+      ],
+      "P_full": [
+       0.0812,
+       0.0105
+      ],
+      "P_opt": [
+       0.0812,
+       0.0105
+      ],
+      "P_loop": [
+       0.0,
+       0.0
+      ],
+      "starts_sd_P_opt": 0.015
+     }
+    }
+   }
+  },
+  {
+   "config": "3\u00d74 open, far",
+   "instances": 3,
+   "qubits": 17,
+   "cycles": 40,
+   "full_paths": [
+    4,
+    4,
+    4
+   ],
+   "simple_paths": [
+    38,
+    38,
+    38
+   ],
+   "ground_state": {
+    "Penalty QUBO": [
+     "path + loop",
+     "optimal path",
+     "path + loop"
+    ],
+    "Cycle-4 HUBO": [
+     "optimal path",
+     "optimal path",
+     "optimal path"
+    ],
+    "Cycle HUBO": [
+     "optimal path",
+     "optimal path",
+     "optimal path"
+    ]
+   },
+   "uniform_P_full": 3.0517578125e-05,
+   "sim_time_s": {
+    "SBF (ideal)": 3.2566666666666664,
+    "Penalty QUBO": 194.23333333333335,
+    "Cycle-4 HUBO": 195.20666666666668,
+    "Cycle HUBO": 528.0266666666666
+   },
+   "by_depth": {
+    "1": {
+     "SBF (ideal)": {
+      "P_simple": [
+       1.0,
+       0.0
+      ],
+      "P_full": [
+       0.0331,
+       0.0005
+      ],
+      "P_opt": [
+       0.0095,
+       0.0151
+      ],
+      "P_loop": [
+       0.0,
+       0.0
+      ],
+      "starts_sd_P_opt": 0.0
+     },
+     "Penalty QUBO": {
+      "P_simple": [
+       0.0011,
+       0.0007
+      ],
+      "P_full": [
+       0.001,
+       0.0009
+      ],
+      "P_opt": [
+       0.0003,
+       0.0002
+      ],
+      "P_loop": [
+       0.001,
+       0.0008
+      ],
+      "starts_sd_P_opt": 0.0001
+     },
+     "Cycle-4 HUBO": {
+      "P_simple": [
+       0.001,
+       0.0006
+      ],
+      "P_full": [
+       0.0009,
+       0.0007
+      ],
+      "P_opt": [
+       0.0002,
+       0.0002
+      ],
+      "P_loop": [
+       0.0008,
+       0.0007
+      ],
+      "starts_sd_P_opt": 0.0001
+     },
+     "Cycle HUBO": {
+      "P_simple": [
+       0.0005,
+       0.0002
+      ],
+      "P_full": [
+       0.0003,
+       0.0002
+      ],
+      "P_opt": [
+       0.0001,
+       0.0001
+      ],
+      "P_loop": [
+       0.0003,
+       0.0002
+      ],
+      "starts_sd_P_opt": 0.0
+     }
+    },
+    "2": {
+     "SBF (ideal)": {
+      "P_simple": [
+       1.0,
+       0.0
+      ],
+      "P_full": [
+       0.1906,
+       0.0218
+      ],
+      "P_opt": [
+       0.094,
+       0.0779
+      ],
+      "P_loop": [
+       0.0,
+       0.0
+      ],
+      "starts_sd_P_opt": 0.0365
+     },
+     "Penalty QUBO": {
+      "P_simple": [
+       0.0015,
+       0.0006
+      ],
+      "P_full": [
+       0.0014,
+       0.0007
+      ],
+      "P_opt": [
+       0.0004,
+       0.0002
+      ],
+      "P_loop": [
+       0.0014,
+       0.0006
+      ],
+      "starts_sd_P_opt": 0.0001
+     },
+     "Cycle-4 HUBO": {
+      "P_simple": [
+       0.0011,
+       0.0004
+      ],
+      "P_full": [
+       0.0009,
+       0.0004
+      ],
+      "P_opt": [
+       0.0003,
+       0.0001
+      ],
+      "P_loop": [
+       0.0008,
+       0.0003
+      ],
+      "starts_sd_P_opt": 0.0001
+     },
+     "Cycle HUBO": {
+      "P_simple": [
+       0.0005,
+       0.0001
+      ],
+      "P_full": [
+       0.0003,
+       0.0001
+      ],
+      "P_opt": [
+       0.0001,
+       0.0
+      ],
+      "P_loop": [
+       0.0003,
+       0.0001
+      ],
+      "starts_sd_P_opt": 0.0
+     }
+    }
+   }
+  },
+  {
+   "config": "3\u00d74 open, adj.",
+   "instances": 3,
+   "qubits": 17,
+   "cycles": 40,
+   "full_paths": [
+    2,
+    2,
+    2
+   ],
+   "simple_paths": [
+    20,
+    20,
+    20
+   ],
+   "ground_state": {
+    "Penalty QUBO": [
+     "path + loop",
+     "optimal path",
+     "optimal path"
+    ],
+    "Cycle-4 HUBO": [
+     "path + loop",
+     "optimal path",
+     "optimal path"
+    ],
+    "Cycle HUBO": [
+     "optimal path",
+     "optimal path",
+     "optimal path"
+    ]
+   },
+   "uniform_P_full": 1.52587890625e-05,
+   "sim_time_s": {
+    "SBF (ideal)": 3.34,
+    "Penalty QUBO": 140.83333333333334,
+    "Cycle-4 HUBO": 145.29333333333332,
+    "Cycle HUBO": 180.23333333333335
+   },
+   "by_depth": {
+    "1": {
+     "SBF (ideal)": {
+      "P_simple": [
+       1.0,
+       0.0
+      ],
+      "P_full": [
+       0.2106,
+       0.0004
+      ],
+      "P_opt": [
+       0.0704,
+       0.1218
+      ],
+      "P_loop": [
+       0.0,
+       0.0
+      ],
+      "starts_sd_P_opt": 0.0
+     },
+     "Penalty QUBO": {
+      "P_simple": [
+       0.0007,
+       0.0005
+      ],
+      "P_full": [
+       0.0006,
+       0.0006
+      ],
+      "P_opt": [
+       0.0003,
+       0.0003
+      ],
+      "P_loop": [
+       0.0003,
+       0.0003
+      ],
+      "starts_sd_P_opt": 0.0002
+     },
+     "Cycle-4 HUBO": {
+      "P_simple": [
+       0.0009,
+       0.0
+      ],
+      "P_full": [
+       0.0007,
+       0.0
+      ],
+      "P_opt": [
+       0.0004,
+       0.0
+      ],
+      "P_loop": [
+       0.0003,
+       0.0
+      ],
+      "starts_sd_P_opt": 0.0002
+     },
+     "Cycle HUBO": {
+      "P_simple": [
+       0.0003,
+       0.0002
+      ],
+      "P_full": [
+       0.0002,
+       0.0001
+      ],
+      "P_opt": [
+       0.0001,
+       0.0001
+      ],
+      "P_loop": [
+       0.0001,
+       0.0001
+      ],
+      "starts_sd_P_opt": 0.0
+     }
+    },
+    "2": {
+     "SBF (ideal)": {
+      "P_simple": [
+       1.0,
+       0.0
+      ],
+      "P_full": [
+       0.2106,
+       0.0004
+      ],
+      "P_opt": [
+       0.0704,
+       0.1218
+      ],
+      "P_loop": [
+       0.0,
+       0.0
+      ],
+      "starts_sd_P_opt": 0.0
+     },
+     "Penalty QUBO": {
+      "P_simple": [
+       0.0009,
+       0.0003
+      ],
+      "P_full": [
+       0.0008,
+       0.0004
+      ],
+      "P_opt": [
+       0.0004,
+       0.0002
+      ],
+      "P_loop": [
+       0.0004,
+       0.0002
+      ],
+      "starts_sd_P_opt": 0.0001
+     },
+     "Cycle-4 HUBO": {
+      "P_simple": [
+       0.0008,
+       0.0003
+      ],
+      "P_full": [
+       0.0006,
+       0.0003
+      ],
+      "P_opt": [
+       0.0003,
+       0.0002
+      ],
+      "P_loop": [
+       0.0003,
+       0.0002
+      ],
+      "starts_sd_P_opt": 0.0001
+     },
+     "Cycle HUBO": {
+      "P_simple": [
+       0.0003,
+       0.0001
+      ],
+      "P_full": [
+       0.0002,
+       0.0001
+      ],
+      "P_opt": [
+       0.0001,
+       0.0001
+      ],
+      "P_loop": [
+       0.0001,
+       0.0
+      ],
+      "starts_sd_P_opt": 0.0
+     }
+    }
+   }
+  },
+  {
+   "config": "3\u00d74 obstacle",
+   "instances": 3,
+   "qubits": 17,
+   "cycles": 40,
+   "full_paths": [
+    2,
+    2,
+    2
+   ],
+   "simple_paths": [
+    7,
+    7,
+    7
+   ],
+   "ground_state": {
+    "Penalty QUBO": [
+     "optimal path",
+     "path + loop",
+     "optimal path"
+    ],
+    "Cycle-4 HUBO": [
+     "optimal path",
+     "path + loop",
+     "optimal path"
+    ],
+    "Cycle HUBO": [
+     "optimal path",
+     "optimal path",
+     "optimal path"
+    ]
+   },
+   "uniform_P_full": 1.52587890625e-05,
+   "sim_time_s": {
+    "SBF (ideal)": 6.1933333333333325,
+    "Penalty QUBO": 200.98000000000002,
+    "Cycle-4 HUBO": 201.00333333333333,
+    "Cycle HUBO": 209.73666666666668
+   },
+   "by_depth": {
+    "1": {
+     "SBF (ideal)": {
+      "P_simple": [
+       0.6206,
+       0.0005
+      ],
+      "P_full": [
+       0.5954,
+       0.0
+      ],
+      "P_opt": [
+       0.2977,
+       0.0
+      ],
+      "P_loop": [
+       0.0,
+       0.0
+      ],
+      "starts_sd_P_opt": 0.0
+     },
+     "Penalty QUBO": {
+      "P_simple": [
+       0.004,
+       0.0001
+      ],
+      "P_full": [
+       0.0039,
+       0.0001
+      ],
+      "P_opt": [
+       0.0019,
+       0.0
+      ],
+      "P_loop": [
+       0.0019,
+       0.0001
+      ],
+      "starts_sd_P_opt": 0.0001
+     },
+     "Cycle-4 HUBO": {
+      "P_simple": [
+       0.0029,
+       0.0002
+      ],
+      "P_full": [
+       0.0027,
+       0.0002
+      ],
+      "P_opt": [
+       0.0014,
+       0.0001
+      ],
+      "P_loop": [
+       0.0014,
+       0.0002
+      ],
+      "starts_sd_P_opt": 0.0001
+     },
+     "Cycle HUBO": {
+      "P_simple": [
+       0.0011,
+       0.0001
+      ],
+      "P_full": [
+       0.001,
+       0.0001
+      ],
+      "P_opt": [
+       0.0005,
+       0.0001
+      ],
+      "P_loop": [
+       0.0006,
+       0.0001
+      ],
+      "starts_sd_P_opt": 0.0001
+     }
+    },
+    "2": {
+     "SBF (ideal)": {
+      "P_simple": [
+       0.6205,
+       0.0005
+      ],
+      "P_full": [
+       0.5954,
+       0.0
+      ],
+      "P_opt": [
+       0.2977,
+       0.0
+      ],
+      "P_loop": [
+       0.0,
+       0.0
+      ],
+      "starts_sd_P_opt": 0.0003
+     },
+     "Penalty QUBO": {
+      "P_simple": [
+       0.0065,
+       0.0034
+      ],
+      "P_full": [
+       0.0063,
+       0.0034
+      ],
+      "P_opt": [
+       0.0032,
+       0.0017
+      ],
+      "P_loop": [
+       0.0033,
+       0.0021
+      ],
+      "starts_sd_P_opt": 0.0007
+     },
+     "Cycle-4 HUBO": {
+      "P_simple": [
+       0.0053,
+       0.0007
+      ],
+      "P_full": [
+       0.0051,
+       0.0007
+      ],
+      "P_opt": [
+       0.0026,
+       0.0003
+      ],
+      "P_loop": [
+       0.0028,
+       0.0007
+      ],
+      "starts_sd_P_opt": 0.0006
+     },
+     "Cycle HUBO": {
+      "P_simple": [
+       0.0013,
+       0.0003
+      ],
+      "P_full": [
+       0.0012,
+       0.0003
+      ],
+      "P_opt": [
+       0.0006,
+       0.0001
+      ],
+      "P_loop": [
+       0.0007,
+       0.0002
+      ],
+      "starts_sd_P_opt": 0.0001
+     }
+    }
+   }
+  }
+ ]
+}

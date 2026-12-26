@@ -1,0 +1,368 @@
+{
+ "A_free": {
+  "edges": 12,
+  "simple_paths": 12,
+  "full_coverage_paths": 2,
+  "dfs_best_cost": 4.28,
+  "dfs_time_s": 0.0001,
+  "sbf_reaches_all_paths": true,
+  "sbf_reachable_with_hard_obstacle": 12,
+  "sbf_reachable_with_weighted_obstacle": 12,
+  "simple_paths_ignoring_obstacle": 12,
+  "qubits_penalty_qubo": 12,
+  "qubits_reported_in_21": "20 (12 edge + 8 ancilla)",
+  "constrained": [
+   {
+    "p": 1,
+    "P_opt": 0.052400697021420806,
+    "subspace_size": 12,
+    "subspace_optimum_is_dfs_best": true,
+    "P_valid": 1.0,
+    "most_likely_is_opt": false
+   },
+   {
+    "p": 2,
+    "P_opt": 0.11166126255834236,
+    "subspace_size": 12,
+    "subspace_optimum_is_dfs_best": true,
+    "P_valid": 1.0,
+    "most_likely_is_opt": false
+   },
+   {
+    "p": 3,
+    "P_opt": 0.19314989978368058,
+    "subspace_size": 12,
+    "subspace_optimum_is_dfs_best": true,
+    "P_valid": 1.0,
+    "most_likely_is_opt": false
+   }
+  ],
+  "penalty": [
+   {
+    "p": 1,
+    "P_opt": 0.006451133327824954,
+    "P_valid": 0.012140268624324962,
+    "P_degree_ok": 0.024262454868586462,
+    "n_valid": 2,
+    "n_degree_ok": 4,
+    "ground_state_valid": true,
+    "optimum_rank": 1,
+    "most_likely_valid": true
+   },
+   {
+    "p": 2,
+    "P_opt": 0.009936798878629811,
+    "P_valid": 0.018207000285263737,
+    "P_degree_ok": 0.03634273664359096,
+    "n_valid": 2,
+    "n_degree_ok": 4,
+    "ground_state_valid": true,
+    "optimum_rank": 1,
+    "most_likely_valid": true
+   },
+   {
+    "p": 3,
+    "P_opt": 0.006709232224564622,
+    "P_valid": 0.012657800208664628,
+    "P_degree_ok": 0.02529483525856181,
+    "n_valid": 2,
+    "n_degree_ok": 4,
+    "ground_state_valid": true,
+    "optimum_rank": 1,
+    "most_likely_valid": true
+   }
+  ],
+  "penalty_sweep": [
+   {
+    "P": 0.25,
+    "P_opt": 0.0008728744803853943,
+    "P_valid": 0.001048578360176465,
+    "P_degree_ok": 0.0018370658741914403,
+    "n_valid": 2,
+    "n_degree_ok": 4,
+    "ground_state_valid": false,
+    "optimum_rank": 144,
+    "most_likely_valid": false
+   },
+   {
+    "P": 0.5,
+    "P_opt": 0.0035279354625072684,
+    "P_valid": 0.005442864886217826,
+    "P_degree_ok": 0.010655461150318558,
+    "n_valid": 2,
+    "n_degree_ok": 4,
+    "ground_state_valid": false,
+    "optimum_rank": 2,
+    "most_likely_valid": false
+   },
+   {
+    "P": 1.0,
+    "P_opt": 0.006630211011758075,
+    "P_valid": 0.011709543679243022,
+    "P_degree_ok": 0.023320499658489074,
+    "n_valid": 2,
+    "n_degree_ok": 4,
+    "ground_state_valid": true,
+    "optimum_rank": 1,
+    "most_likely_valid": true
+   },
+   {
+    "P": 2.0,
+    "P_opt": 0.009936798878629811,
+    "P_valid": 0.018207000285263737,
+    "P_degree_ok": 0.03634273664359096,
+    "n_valid": 2,
+    "n_degree_ok": 4,
+    "ground_state_valid": true,
+    "optimum_rank": 1,
+    "most_likely_valid": true
+   },
+   {
+    "P": 4.0,
+    "P_opt": 0.008949490267199312,
+    "P_valid": 0.017136677604084695,
+    "P_degree_ok": 0.034265734826464264,
+    "n_valid": 2,
+    "n_degree_ok": 4,
+    "ground_state_valid": true,
+    "optimum_rank": 1,
+    "most_likely_valid": true
+   },
+   {
+    "P": 8.0,
+    "P_opt": 0.010837038981846844,
+    "P_valid": 0.021171775455361024,
+    "P_degree_ok": 0.042339158580282976,
+    "n_valid": 2,
+    "n_degree_ok": 4,
+    "ground_state_valid": true,
+    "optimum_rank": 1,
+    "most_likely_valid": true
+   }
+  ],
+  "sa_qubo_success_rate": 1.0,
+  "sa_qubo_valid_rate": 1.0,
+  "weights": [
+   0.66,
+   0.91,
+   0.8,
+   0.3,
+   0.37,
+   0.89,
+   0.1,
+   0.84,
+   0.82,
+   0.52,
+   0.37,
+   0.35
+  ],
+  "best_path_bits": [
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ "B_obstacle": {
+  "edges": 12,
+  "simple_paths": 2,
+  "full_coverage_paths": 1,
+  "dfs_best_cost": 3.31,
+  "dfs_time_s": 0.0,
+  "sbf_reaches_all_paths": false,
+  "sbf_reachable_with_hard_obstacle": 1,
+  "sbf_reachable_with_weighted_obstacle": 8,
+  "simple_paths_ignoring_obstacle": 8,
+  "qubits_penalty_qubo": 12,
+  "qubits_reported_in_21": "20 (12 edge + 8 ancilla)",
+  "constrained": [
+   {
+    "p": 1,
+    "P_opt": 0.6688558487604627,
+    "subspace_size": 8,
+    "subspace_optimum_is_dfs_best": true,
+    "P_valid": 1.0,
+    "most_likely_is_opt": true
+   },
+   {
+    "p": 2,
+    "P_opt": 0.6682211002543532,
+    "subspace_size": 8,
+    "subspace_optimum_is_dfs_best": true,
+    "P_valid": 1.0,
+    "most_likely_is_opt": true
+   },
+   {
+    "p": 3,
+    "P_opt": 0.8344721842291385,
+    "subspace_size": 8,
+    "subspace_optimum_is_dfs_best": true,
+    "P_valid": 1.0,
+    "most_likely_is_opt": true
+   }
+  ],
+  "penalty": [
+   {
+    "p": 1,
+    "P_opt": 0.057909041617842445,
+    "P_valid": 0.057909041617842445,
+    "P_degree_ok": 0.057909041617842445,
+    "n_valid": 1,
+    "n_degree_ok": 1,
+    "ground_state_valid": true,
+    "optimum_rank": 1,
+    "most_likely_valid": true
+   },
+   {
+    "p": 2,
+    "P_opt": 0.13655189271702928,
+    "P_valid": 0.13655189271702928,
+    "P_degree_ok": 0.13655189271702928,
+    "n_valid": 1,
+    "n_degree_ok": 1,
+    "ground_state_valid": true,
+    "optimum_rank": 1,
+    "most_likely_valid": true
+   },
+   {
+    "p": 3,
+    "P_opt": 0.14066064439479517,
+    "P_valid": 0.14066064439479517,
+    "P_degree_ok": 0.14066064439479517,
+    "n_valid": 1,
+    "n_degree_ok": 1,
+    "ground_state_valid": true,
+    "optimum_rank": 1,
+    "most_likely_valid": true
+   }
+  ],
+  "penalty_sweep": [
+   {
+    "P": 0.25,
+    "P_opt": 0.0065468399026092075,
+    "P_valid": 0.0065468399026092075,
+    "P_degree_ok": 0.0065468399026092075,
+    "n_valid": 1,
+    "n_degree_ok": 1,
+    "ground_state_valid": false,
+    "optimum_rank": 18,
+    "most_likely_valid": false
+   },
+   {
+    "P": 0.5,
+    "P_opt": 0.021411514857877553,
+    "P_valid": 0.021411514857877553,
+    "P_degree_ok": 0.021411514857877553,
+    "n_valid": 1,
+    "n_degree_ok": 1,
+    "ground_state_valid": false,
+    "optimum_rank": 1,
+    "most_likely_valid": true
+   },
+   {
+    "P": 1.0,
+    "P_opt": 0.057564894577713376,
+    "P_valid": 0.057564894577713376,
+    "P_degree_ok": 0.057564894577713376,
+    "n_valid": 1,
+    "n_degree_ok": 1,
+    "ground_state_valid": true,
+    "optimum_rank": 1,
+    "most_likely_valid": true
+   },
+   {
+    "P": 2.0,
+    "P_opt": 0.13655189271702928,
+    "P_valid": 0.13655189271702928,
+    "P_degree_ok": 0.13655189271702928,
+    "n_valid": 1,
+    "n_degree_ok": 1,
+    "ground_state_valid": true,
+    "optimum_rank": 1,
+    "most_likely_valid": true
+   },
+   {
+    "P": 4.0,
+    "P_opt": 0.1867077404720451,
+    "P_valid": 0.1867077404720451,
+    "P_degree_ok": 0.1867077404720451,
+    "n_valid": 1,
+    "n_degree_ok": 1,
+    "ground_state_valid": true,
+    "optimum_rank": 1,
+    "most_likely_valid": true
+   },
+   {
+    "P": 8.0,
+    "P_opt": 0.2421500064459834,
+    "P_valid": 0.2421500064459834,
+    "P_degree_ok": 0.2421500064459834,
+    "n_valid": 1,
+    "n_degree_ok": 1,
+    "ground_state_valid": true,
+    "optimum_rank": 1,
+    "most_likely_valid": true
+   }
+  ],
+  "sa_qubo_success_rate": 1.0,
+  "sa_qubo_valid_rate": 1.0,
+  "weights": [
+   0.33,
+   0.5,
+   0.55,
+   0.6,
+   1.0,
+   0.81,
+   0.66,
+   0.99,
+   0.29,
+   0.24,
+   0.65,
+   0.14
+  ],
+  "best_path_bits": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   1,
+   1,
+   0,
+   1
+  ]
+ },
+ "multi_robot": [
+  {
+   "grid": "4x4",
+   "robots": 2,
+   "edge_qubits_penalty": 48,
+   "sa_best": -22.9,
+   "sa_best_coverage": "16/16",
+   "sa_time_s": 0.146,
+   "exhaustive_best": -22.9,
+   "exhaustive_pairs": 31684,
+   "exhaustive_time_s": 1.09,
+   "sa_success_rate": 1.0
+  },
+  {
+   "grid": "5x5",
+   "robots": 2,
+   "edge_qubits_penalty": 80,
+   "sa_best": -36.57,
+   "sa_best_coverage": "25/25",
+   "sa_time_s": 0.186
+  }
+ ]
+}

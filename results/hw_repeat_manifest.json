@@ -1,0 +1,16 @@
+{
+ "backend": "ibm_fez",
+ "job_id": "dbfom1vgdj9s73bc4pag",
+ "reps": 3,
+ "shots": 4000,
+ "labels": [
+  "[1]/[21] coverage p=1",
+  "[1]/[21] coverage p=2",
+  "[1]/[21] coverage p=3"
+ ],
+ "two_qubit_gates": [
+  81,
+  180,
+  308
+ ]
+}
