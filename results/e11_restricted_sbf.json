@@ -1,0 +1,426 @@
+{
+ "instance": "A_free",
+ "rows": [
+  {
+   "cells": [
+    0
+   ],
+   "n_cells": 1,
+   "reachable": 2,
+   "reachable_full": 0,
+   "best_reachable": false,
+   "pairs": 1,
+   "two_qubit_gates": 313,
+   "qaoa": [
+    {
+     "p": 1,
+     "P_full": 0.0,
+     "P_opt": 0.0
+    },
+    {
+     "p": 2,
+     "P_full": 0.0,
+     "P_opt": 0.0
+    },
+    {
+     "p": 3,
+     "P_full": 0.0,
+     "P_opt": 0.0
+    }
+   ]
+  },
+  {
+   "cells": [
+    1
+   ],
+   "n_cells": 1,
+   "reachable": 2,
+   "reachable_full": 0,
+   "best_reachable": false,
+   "pairs": 1,
+   "two_qubit_gates": 341,
+   "qaoa": [
+    {
+     "p": 1,
+     "P_full": 0.0,
+     "P_opt": 0.0
+    },
+    {
+     "p": 2,
+     "P_full": 0.0,
+     "P_opt": 0.0
+    },
+    {
+     "p": 3,
+     "P_full": 0.0,
+     "P_opt": 0.0
+    }
+   ]
+  },
+  {
+   "cells": [
+    2
+   ],
+   "n_cells": 1,
+   "reachable": 1,
+   "reachable_full": 0,
+   "best_reachable": false,
+   "pairs": 0,
+   "two_qubit_gates": 0,
+   "qaoa": []
+  },
+  {
+   "cells": [
+    3
+   ],
+   "n_cells": 1,
+   "reachable": 2,
+   "reachable_full": 0,
+   "best_reachable": false,
+   "pairs": 1,
+   "two_qubit_gates": 370,
+   "qaoa": [
+    {
+     "p": 1,
+     "P_full": 0.0,
+     "P_opt": 0.0
+    },
+    {
+     "p": 2,
+     "P_full": 0.0,
+     "P_opt": 0.0
+    },
+    {
+     "p": 3,
+     "P_full": 0.0,
+     "P_opt": 0.0
+    }
+   ]
+  },
+  {
+   "cells": [
+    0,
+    1
+   ],
+   "n_cells": 2,
+   "reachable": 4,
+   "reachable_full": 0,
+   "best_reachable": false,
+   "pairs": 4,
+   "two_qubit_gates": 1305,
+   "qaoa": [
+    {
+     "p": 1,
+     "P_full": 0.0,
+     "P_opt": 0.0
+    },
+    {
+     "p": 2,
+     "P_full": 0.0,
+     "P_opt": 0.0
+    },
+    {
+     "p": 3,
+     "P_full": 0.0,
+     "P_opt": 0.0
+    }
+   ]
+  },
+  {
+   "cells": [
+    0,
+    2
+   ],
+   "n_cells": 2,
+   "reachable": 3,
+   "reachable_full": 1,
+   "best_reachable": true,
+   "pairs": 2,
+   "two_qubit_gates": 669,
+   "qaoa": [
+    {
+     "p": 1,
+     "P_full": 0.9999999999999529,
+     "P_opt": 0.9999999999999529
+    },
+    {
+     "p": 2,
+     "P_full": 0.999999999691402,
+     "P_opt": 0.999999999691402
+    },
+    {
+     "p": 3,
+     "P_full": 0.9999999043585311,
+     "P_opt": 0.9999999043585311
+    }
+   ]
+  },
+  {
+   "cells": [
+    0,
+    3
+   ],
+   "n_cells": 2,
+   "reachable": 3,
+   "reachable_full": 0,
+   "best_reachable": false,
+   "pairs": 2,
+   "two_qubit_gates": 682,
+   "qaoa": [
+    {
+     "p": 1,
+     "P_full": 0.0,
+     "P_opt": 0.0
+    },
+    {
+     "p": 2,
+     "P_full": 0.0,
+     "P_opt": 0.0
+    },
+    {
+     "p": 3,
+     "P_full": 0.0,
+     "P_opt": 0.0
+    }
+   ]
+  },
+  {
+   "cells": [
+    1,
+    2
+   ],
+   "n_cells": 2,
+   "reachable": 2,
+   "reachable_full": 0,
+   "best_reachable": false,
+   "pairs": 1,
+   "two_qubit_gates": 341,
+   "qaoa": [
+    {
+     "p": 1,
+     "P_full": 0.0,
+     "P_opt": 0.0
+    },
+    {
+     "p": 2,
+     "P_full": 0.0,
+     "P_opt": 0.0
+    },
+    {
+     "p": 3,
+     "P_full": 0.0,
+     "P_opt": 0.0
+    }
+   ]
+  },
+  {
+   "cells": [
+    1,
+    3
+   ],
+   "n_cells": 2,
+   "reachable": 4,
+   "reachable_full": 0,
+   "best_reachable": false,
+   "pairs": 4,
+   "two_qubit_gates": 1436,
+   "qaoa": [
+    {
+     "p": 1,
+     "P_full": 0.0,
+     "P_opt": 0.0
+    },
+    {
+     "p": 2,
+     "P_full": 0.0,
+     "P_opt": 0.0
+    },
+    {
+     "p": 3,
+     "P_full": 0.0,
+     "P_opt": 0.0
+    }
+   ]
+  },
+  {
+   "cells": [
+    2,
+    3
+   ],
+   "n_cells": 2,
+   "reachable": 3,
+   "reachable_full": 1,
+   "best_reachable": false,
+   "pairs": 2,
+   "two_qubit_gates": 701,
+   "qaoa": [
+    {
+     "p": 1,
+     "P_full": 0.9999999999902398,
+     "P_opt": 0.0
+    },
+    {
+     "p": 2,
+     "P_full": 0.999999999749968,
+     "P_opt": 0.0
+    },
+    {
+     "p": 3,
+     "P_full": 0.9999999991045896,
+     "P_opt": 0.0
+    }
+   ]
+  },
+  {
+   "cells": [
+    0,
+    1,
+    2
+   ],
+   "n_cells": 3,
+   "reachable": 6,
+   "reachable_full": 1,
+   "best_reachable": true,
+   "pairs": 7,
+   "two_qubit_gates": 2321,
+   "qaoa": [
+    {
+     "p": 1,
+     "P_full": 0.5743684246408828,
+     "P_opt": 0.5743684246408828
+    },
+    {
+     "p": 2,
+     "P_full": 0.8304394540109051,
+     "P_opt": 0.8304394540109051
+    },
+    {
+     "p": 3,
+     "P_full": 0.8866528346068514,
+     "P_opt": 0.8866528346068514
+    }
+   ]
+  },
+  {
+   "cells": [
+    0,
+    1,
+    3
+   ],
+   "n_cells": 3,
+   "reachable": 7,
+   "reachable_full": 0,
+   "best_reachable": false,
+   "pairs": 9,
+   "two_qubit_gates": 2786,
+   "qaoa": [
+    {
+     "p": 1,
+     "P_full": 0.0,
+     "P_opt": 0.0
+    },
+    {
+     "p": 2,
+     "P_full": 0.0,
+     "P_opt": 0.0
+    },
+    {
+     "p": 3,
+     "P_full": 0.0,
+     "P_opt": 0.0
+    }
+   ]
+  },
+  {
+   "cells": [
+    0,
+    2,
+    3
+   ],
+   "n_cells": 3,
+   "reachable": 5,
+   "reachable_full": 2,
+   "best_reachable": true,
+   "pairs": 4,
+   "two_qubit_gates": 1456,
+   "qaoa": [
+    {
+     "p": 1,
+     "P_full": 0.8888888888748299,
+     "P_opt": 0.44444444443741477
+    },
+    {
+     "p": 2,
+     "P_full": 0.8888752431619711,
+     "P_opt": 0.4445311634730652
+    },
+    {
+     "p": 3,
+     "P_full": 0.9862523382862308,
+     "P_opt": 0.5397983527142298
+    }
+   ]
+  },
+  {
+   "cells": [
+    1,
+    2,
+    3
+   ],
+   "n_cells": 3,
+   "reachable": 6,
+   "reachable_full": 1,
+   "best_reachable": false,
+   "pairs": 7,
+   "two_qubit_gates": 2582,
+   "qaoa": [
+    {
+     "p": 1,
+     "P_full": 0.647041987117135,
+     "P_opt": 0.0
+    },
+    {
+     "p": 2,
+     "P_full": 0.8385773194229548,
+     "P_opt": 0.0
+    },
+    {
+     "p": 3,
+     "P_full": 0.8542799208143681,
+     "P_opt": 0.0
+    }
+   ]
+  },
+  {
+   "cells": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "n_cells": 4,
+   "reachable": 12,
+   "reachable_full": 2,
+   "best_reachable": true,
+   "pairs": 18,
+   "two_qubit_gates": 6360,
+   "qaoa": [
+    {
+     "p": 1,
+     "P_full": 0.10480137285643065,
+     "P_opt": 0.05240068642821537
+    },
+    {
+     "p": 2,
+     "P_full": 0.16135691981750688,
+     "P_opt": 0.11393731534649804
+    },
+    {
+     "p": 3,
+     "P_full": 0.4152789697889708,
+     "P_opt": 0.19298202491990357
+    }
+   ]
+  }
+ ]
+}
